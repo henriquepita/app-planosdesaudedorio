@@ -104,8 +104,10 @@ details.duvida p{margin:0;padding:0 18px 18px;color:var(--suave)}
 .op-tile{background:var(--card);border:2px solid var(--linha);border-radius:var(--raio);
   padding:18px 16px;text-align:left;color:var(--texto);min-height:118px;width:100%}
 .op-tile:active{border-color:var(--cor)}
-.op-mono{width:46px;height:46px;border-radius:14px;background:var(--cor);color:#fff;font-weight:900;
-  display:flex;align-items:center;justify-content:center;font-size:1.05rem;margin-bottom:10px}
+.op-logo{height:72px;width:100%;display:flex;align-items:center;justify-content:center;
+  background:#fff;border-radius:14px;padding:8px 10px;margin-bottom:12px;box-sizing:border-box}
+.op-logo img{max-width:100%;max-height:56px;width:auto;height:auto;object-fit:contain;display:block}
+.op-tile-larga .op-logo{max-width:340px}
 .op-tile strong{display:block;font-size:1.12rem;line-height:1.25}
 .op-tile span{color:var(--suave);font-size:.95rem}
 .op-tile-larga{grid-column:1/-1;min-height:0}
@@ -334,16 +336,16 @@ select.cidade{font:inherit;width:100%;min-height:56px;padding:13px 14px;border:2
     <h1 style="font-size:1.8rem">Operadoras que o Rio procura</h1>
     <p class="lead">Você não fica preso a uma só. Toque numa operadora para montar a cotação dela, ou compare todas no WhatsApp.</p>
     <div class="ops-tiles">
-      <button class="op-tile" type="button" style="--cor:#004b8d" data-operadora="Amil"><span class="op-mono" aria-hidden="true">AM</span><strong>Amil</strong><span>Bronze a partir de R$ 296,39/mês</span></button>
-      <button class="op-tile" type="button" style="--cor:#009444" data-operadora="Assim Saúde"><span class="op-mono" aria-hidden="true">AS</span><strong>Assim Saúde</strong><span>Família, MEI e tabela Qualicorp</span></button>
-      <button class="op-tile" type="button" style="--cor:#007a87" data-operadora="Cemeru"><span class="op-mono" aria-hidden="true">CE</span><strong>Cemeru</strong><span>Operadora regional no RJ</span></button>
-      <button class="op-tile" type="button" style="--cor:#c2187a" data-operadora="Klini Saúde"><span class="op-mono" aria-hidden="true">KL</span><strong>Klini Saúde</strong><span>Família e pequenas empresas</span></button>
-      <button class="op-tile" type="button" style="--cor:#6c2bd9" data-operadora="Leve Saúde"><span class="op-mono" aria-hidden="true">LE</span><strong>Leve Saúde</strong><span>Sem coparticipação</span></button>
-      <button class="op-tile" type="button" style="--cor:#0e7c61" data-operadora="MedSênior"><span class="op-mono" aria-hidden="true">MS</span><strong>MedSênior</strong><span>Pensada para o público sênior</span></button>
-      <button class="op-tile" type="button" style="--cor:#123a7d" data-operadora="Prevent Senior"><span class="op-mono" aria-hidden="true">PS</span><strong>Prevent Senior</strong><span>Voltada à terceira idade</span></button>
-      <button class="op-tile" type="button" style="--cor:#0f766e" data-operadora="Samoc"><span class="op-mono" aria-hidden="true">SA</span><strong>Samoc</strong><span>Sem coparticipação, com tabela</span></button>
-      <button class="op-tile" type="button" style="--cor:#e85d04" data-operadora="SulAmérica"><span class="op-mono" aria-hidden="true">SU</span><strong>SulAmérica</strong><span>Individual, família e empresa</span></button>
-      <button class="op-tile op-tile-larga" type="button" style="--cor:#00995d" data-operadora="Unimed Regional Fluminense"><span class="op-mono" aria-hidden="true">UN</span><strong>Unimed Regional Fluminense</strong><span>Tabela válida até junho/2027</span></button>
+      <button class="op-tile" type="button" style="--cor:#004b8d" data-operadora="Amil"><span class="op-logo"><img src="assets/e0eafdc2d8b5e386.png" alt="Logo oficial da Amil" width="640" height="246" loading="lazy"></span><strong>Amil</strong><span>Bronze a partir de R$ 296,39/mês</span></button>
+      <button class="op-tile" type="button" style="--cor:#009444" data-operadora="Assim Saúde"><span class="op-logo"><img src="assets/4bf6801965c85ded.png" alt="Logo oficial da Assim Saúde" width="500" height="190" loading="lazy"></span><strong>Assim Saúde</strong><span>Família, MEI e tabela Qualicorp</span></button>
+      <button class="op-tile" type="button" style="--cor:#007a87" data-operadora="Cemeru"><span class="op-logo"><img src="assets/08c7c17f46f9204e.png" alt="Logo oficial da Cemeru" width="640" height="257" loading="lazy"></span><strong>Cemeru</strong><span>Operadora regional no RJ</span></button>
+      <button class="op-tile" type="button" style="--cor:#c2187a" data-operadora="Klini Saúde"><span class="op-logo"><img src="assets/76d8f81c718aeb03.png" alt="Logo oficial da Klini Saúde" width="569" height="320" loading="lazy"></span><strong>Klini Saúde</strong><span>Família e pequenas empresas</span></button>
+      <button class="op-tile" type="button" style="--cor:#6c2bd9" data-operadora="Leve Saúde"><span class="op-logo"><img src="assets/7579c357b0f3091e.png" alt="Logo oficial da Leve Saúde" width="544" height="195" loading="lazy"></span><strong>Leve Saúde</strong><span>Sem coparticipação</span></button>
+      <button class="op-tile" type="button" style="--cor:#0e7c61" data-operadora="MedSênior"><span class="op-logo"><img src="assets/a6496d715d1ad47b.png" alt="Logo oficial da MedSênior" width="640" height="221" loading="lazy"></span><strong>MedSênior</strong><span>Pensada para o público sênior</span></button>
+      <button class="op-tile" type="button" style="--cor:#123a7d" data-operadora="Prevent Senior"><span class="op-logo"><img src="assets/7a6fd117c4319e12.png" alt="Logo oficial da Prevent Senior" width="640" height="267" loading="lazy"></span><strong>Prevent Senior</strong><span>Voltada à terceira idade</span></button>
+      <button class="op-tile" type="button" style="--cor:#0f766e" data-operadora="Samoc"><span class="op-logo"><img src="assets/df79b534144e9867.png" alt="Logo oficial da Samoc" width="640" height="193" loading="lazy"></span><strong>Samoc</strong><span>Sem coparticipação, com tabela</span></button>
+      <button class="op-tile" type="button" style="--cor:#e85d04" data-operadora="SulAmérica"><span class="op-logo"><img src="assets/a5fba0be4235165c.png" alt="Logo oficial da SulAmérica" width="408" height="118" loading="lazy"></span><strong>SulAmérica</strong><span>Individual, família e empresa</span></button>
+      <button class="op-tile op-tile-larga" type="button" style="--cor:#00995d" data-operadora="Unimed Regional Fluminense"><span class="op-logo"><img src="assets/e9a2dacf0a2014f2.png" alt="Logo oficial da Unimed Regional Fluminense" width="640" height="214" loading="lazy"></span><strong>Unimed Regional Fluminense</strong><span>Tabela válida até junho/2027</span></button>
     </div>
     <section class="card">
       <h2>Também cotamos</h2>
