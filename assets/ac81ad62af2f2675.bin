@@ -1,0 +1,25 @@
+{
+  "name": "Planos de Saúde do Rio",
+  "short_name": "Planos Saúde Rio",
+  "lang": "pt-BR",
+  "start_url": "../index.html",
+  "scope": "../",
+  "display": "standalone",
+  "background_color": "#eef4fb",
+  "theme_color": "#0b3d91",
+  "description": "Tabelas de planos de saúde no RJ e cotação no WhatsApp.",
+  "icons": [
+    {
+      "src": "favicon.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
